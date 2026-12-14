@@ -212,6 +212,89 @@ input:disabled,select:disabled,textarea:disabled{background:var(--grey-bg);color
 }
 @media(max-width:520px){.alerts{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}
   .toolbar{flex-direction:column-reverse}.search{flex:none;width:100%}.chips{flex:none;width:100%}}
+/* ---- client feedback ---- */
+.pill.fb-ok{background:#fef0c7;color:#7a4a00;font-weight:700}
+.pill.fb-wait{background:var(--blue-bg);color:var(--blue)}
+.pill.fb-todo{background:var(--amber-bg);color:var(--amber);font-weight:600}
+.chip.fbchip{border-color:#f7c46c}
+.chip.fbchip.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.sp.rate{background:#fef0c7;color:#7a4a00}
+.stars{color:var(--accent);letter-spacing:1px;white-space:nowrap}
+.stars .off{color:#d0d5dd}
+.fb{grid-column:1/-1;display:grid;gap:12px;min-width:0}
+.fb-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.fb-head h2{margin:0;font-size:18px;color:var(--navy);flex:1;min-width:180px}
+.fb-head small{display:block;font-weight:400;font-size:12.5px;color:var(--muted);margin-top:2px}
+.fb-head select{width:auto;padding:8px 10px}
+.fb-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.fb-tile{background:var(--card);border-radius:12px;box-shadow:var(--shadow);padding:12px 14px;min-width:0}
+.fb-tile b{display:block;font-size:24px;line-height:1.15;font-variant-numeric:tabular-nums}
+.fb-tile span{font-size:12px;color:var(--muted)}
+.fb-tile .stars{font-size:14px;display:block;margin:2px 0 1px}
+.fb-tile.warn b{color:var(--amber)}
+.fb-cols{display:grid;gap:12px}
+@media(min-width:900px){.fb-cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.fb-card{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:14px 16px;min-width:0}
+.fb-card h3{margin:0 0 6px;font-size:15px;color:var(--navy)}
+.fb-card h3 small{font-weight:400;color:var(--muted);font-size:12.5px;margin-left:6px}
+.fb-bar{display:grid;grid-template-columns:minmax(104px,150px) minmax(0,1fr) 34px;align-items:center;gap:10px;margin:8px 0;font-size:13.5px}
+.fb-track{height:10px;border-radius:999px;background:var(--grey-bg);overflow:hidden}
+.fb-fill{height:100%;border-radius:999px}
+.fb-bar b{text-align:right;font-variant-numeric:tabular-nums}
+.fb-tbl{width:100%;border-collapse:collapse;font-size:13.5px}
+.fb-tbl th{text-align:left;font-size:12px;color:var(--muted);font-weight:600;padding:4px 6px;border-bottom:1px solid var(--line)}
+.fb-tbl td{padding:7px 6px;border-bottom:1px solid var(--line)}
+.fb-tbl tr:last-child td{border-bottom:0}
+.fb-tbl .n{text-align:right;font-variant-numeric:tabular-nums}
+.fb-item{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--line);cursor:pointer}
+.fb-item:first-of-type{border-top:0}
+.fb-item.low{background:linear-gradient(90deg,var(--red-bg),transparent 60%);margin:0 -16px;padding-left:16px;padding-right:16px}
+.fb-score{flex:none;width:54px;text-align:center}
+.fb-score b{display:block;font-size:22px;line-height:1.1;font-variant-numeric:tabular-nums}
+.fb-score .stars{font-size:10px;letter-spacing:0}
+.fb-main{flex:1;min-width:0}
+.fb-main .t{font-weight:600}
+.fb-main .m{font-size:12.5px;color:var(--muted)}
+.fb-pts{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12.5px;margin-top:4px;color:#344054}
+.fb-pts b{font-variant-numeric:tabular-nums}
+.fb-cmt{margin:6px 0 0;padding:6px 10px;border-left:3px solid var(--accent);background:#fffaf0;border-radius:0 8px 8px 0;font-size:13.5px;font-style:italic}
+.fb-act{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.fb-act .btn{padding:8px 12px;font-size:13.5px;flex:0 0 auto;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.fb-status{font-size:13.5px;margin-top:6px}
+.fb-got .fb-avg{display:flex;align-items:center;gap:10px;margin-top:8px}
+.fb-got .fb-avg b{font-size:30px;line-height:1}
+.fb-got .fb-avg .stars{font-size:18px}
+.fb-got .fb-avg small{color:var(--muted);font-size:12px;display:block}
+.fb-got .fb-bar{grid-template-columns:minmax(120px,170px) auto 24px;justify-content:start}
+.fb-empty{color:var(--muted);font-size:13.5px;padding:4px 0}
+@media(max-width:620px){.fb-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pill.fb-eng{background:#e6f4ea;color:#0e6b35}
+.pill.fb-req{background:var(--blue-bg);color:var(--blue)}
+.fb-tile b small{font-size:13px;color:var(--muted);font-weight:400}
+.fb-bar3{grid-template-columns:minmax(104px,150px) minmax(0,1fr) 34px 34px 34px}
+.fb-bar3 i{font-style:normal;text-align:right;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.fb-legend{display:grid;grid-template-columns:minmax(104px,150px) minmax(0,1fr) 34px 34px 34px;gap:10px;font-size:11px;color:var(--muted);text-align:right}
+.fb-legend span:first-child{grid-column:3}
+.fb-scroll{overflow-x:auto}
+.fb-item .btn.sm{margin-left:auto;align-self:center}
+.btn.sm{padding:7px 12px;font-size:13px;flex:0 0 auto}
+.fb-mine{border:2px solid var(--accent)}
+.fb-sec .fb-got{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:10px}
+.fb-kind{font-weight:700;font-size:13.5px;color:var(--navy)}
+.fb-got .fb-avg .btn{margin-left:auto}
+.rate-cta{grid-column:1/-1;display:flex;align-items:center;gap:12px;background:#fff8e6;border:2px solid var(--accent);border-radius:var(--r);padding:12px 14px}
+.rate-cta div{flex:1;min-width:0}
+.rate-cta small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+.rate-cta .btn{flex:0 0 auto}
+.rq{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 0;border-top:1px solid var(--line)}
+.rq:first-of-type{border-top:0}
+.rq-t{flex:1 1 180px;min-width:0}
+.rq-t small{display:block;color:var(--muted);font-size:12.5px}
+.rstars{display:flex;align-items:center;gap:2px}
+.rstars button{border:0;background:none;padding:0 2px;font-size:32px;line-height:1.1;color:#d0d5dd;cursor:pointer;min-width:40px;min-height:40px;border-radius:8px}
+.rstars button.on{color:var(--accent)}
+.rstars button:focus-visible{outline:2px solid var(--navy)}
+.rword{font-size:12.5px;color:var(--muted);min-width:66px;margin-left:4px}
 </style>
 </head>
 <body>
@@ -367,7 +450,7 @@ const store = {
   set(p){ try { localStorage.setItem(LS, JSON.stringify(Object.assign(store.get(), p))); } catch(e){} }
 };
 
-const S = { designer:'', user:null, key:'', demo:false, api:'', requests:[], team:[], filter:'active', quick:'', q:'', open:null, busy:false };
+const S = { feedback:[], designer:'', user:null, key:'', demo:false, api:'', requests:[], team:[], filter:'active', quick:'', q:'', open:null, busy:false };
 
 /* ---------------- API ---------------- */
 async function api(action, data = {}){
@@ -436,7 +519,9 @@ function fillNames(team){
   const grp = t => team.filter(m => m.team.toLowerCase() === t);
   const opt = m => `<option value="${esc(m.name)}">${esc(m.name)}${m.lead ? ' (Design Head)' : ''}</option>`;
   $('#nameSel').innerHTML = '<option value="">Select your name</option>' +
-    `<optgroup label="Sales">${grp('sales').map(opt).join('')}</optgroup><optgroup label="Design">${grp('design').map(opt).join('')}</optgroup>` +
+    `<optgroup label="Sales">${grp('sales').map(opt).join('')}</optgroup>` +
+    (grp('engineering').length ? `<optgroup label="Engineering">${grp('engineering').map(opt).join('')}</optgroup>` : '') +
+    `<optgroup label="Design">${grp('design').map(opt).join('')}</optgroup>` +
     (grp('management').length ? `<optgroup label="Management">${grp('management').map(opt).join('')}</optgroup>` : '');
   const last = store.get().lastName; if (last) $('#nameSel').value = last;
 }
@@ -468,10 +553,10 @@ $('#bellBtn').onclick = () => openNotify();
 
 function showApp(){
   $('#loginView').classList.add('hidden'); $('#appView').classList.remove('hidden');
-  const roleName = { sales:'Sales', lead:'Design Head', designer:'Designer', management:'Management' }[S.user.role];
+  const roleName = { sales:'Sales', engineering:'Engineering', lead:'Design Head', designer:'Designer', management:'Management' }[S.user.role];
   $('#whoami').textContent = `${S.user.name} · ${roleName}`;
   $('#demoTag').classList.toggle('hidden', !S.demo);
-  $('#newBtn').classList.toggle('hidden', !(S.user.role === 'sales' || S.user.role === 'lead'));
+  $('#newBtn').classList.toggle('hidden', !(isRequesterRole() || S.user.role === 'lead'));
   $('#teamBtn').classList.toggle('hidden', S.user.role !== 'lead');
   S.filter = S.user.role === 'designer' ? 'mine' : 'active';
   S.designer = '';
@@ -485,8 +570,8 @@ async function refresh(manual){
   if (manual) $('#refreshBtn').innerHTML = '<span class="spin"></span>';
   try {
     const d = await api('list');
-    S.requests = d.requests; S.team = d.team; setHolidays(d.holidays);
-    render();
+    S.requests = d.requests; S.team = d.team; S.feedback = d.feedback || []; setHolidays(d.holidays);
+    renderChips(); render();
     openFromHash();
   } catch(e){
     if (/team key|not found in the team/i.test(e.message)) { toast(e.message + ' — please sign in again', true); $('#logoutBtn').click(); }
@@ -500,18 +585,20 @@ setInterval(() => { if (S.user) render(); }, 60000); // keep "due in" times fres
 /* ---------------- list view ---------------- */
 const FILTERS = {
   active:   { label:'All open',    fn: r => !CLOSED.includes(r.Status) },
-  mine:     { label:'My jobs',     fn: r => !CLOSED.includes(r.Status) && (S.user.role === 'sales' ? r.CreatedBy === S.user.name : r.AssignedTo === S.user.name) },
+  mine:     { label:'My jobs',     fn: r => !CLOSED.includes(r.Status) && (isRequesterRole() ? r.CreatedBy === S.user.name : r.AssignedTo === S.user.name) },
   unassigned:{label:'Unassigned',  fn: r => !CLOSED.includes(r.Status) && !r.AssignedTo },
   info:     { label:'Info needed', fn: r => r.Status === 'Info Needed' },
   review:   { label:'Review',      fn: r => r.Status === 'Review' },
   done:     { label:'Completed',   fn: r => r.Status === 'Completed' },
-  all:      { label:'All',         fn: () => true }
+  all:      { label:'All',         fn: () => true },
+  feedback: { label:'★ Feedback',  fn: () => false }
 };
 function renderChips(){
-  const keys = S.user.role === 'management' ? ['active','unassigned','review','info','done','all']
+  const keys = (S.user.role === 'management' ? ['active','unassigned','review','info','done','all']
             : S.user.role === 'lead' ? ['active','mine','unassigned','review','info','done','all']
-            : S.user.role === 'sales' ? ['active','mine','info','done','all'] : ['mine','active','info','done','all'];
-  $('#chips').innerHTML = keys.map(k => `<button class="chip ${S.filter === k ? 'on' : ''}" data-f="${k}">${FILTERS[k].label}</button>`).join('');
+            : isRequesterRole() ? ['active','mine','info','done','all'] : ['mine','active','info','done','all']).concat('feedback');
+  const pend = myPendingRatings().length;
+  $('#chips').innerHTML = keys.map(k => `<button class="chip ${k === 'feedback' ? 'fbchip ' : ''}${S.filter === k ? 'on' : ''}" data-f="${k}">${FILTERS[k].label}${k === 'feedback' && pend ? ' · ' + pend + ' to rate' : ''}</button>`).join('');
   $('#chips').querySelectorAll('.chip').forEach(b => b.onclick = () => { S.filter = b.dataset.f; S.quick = ''; renderChips(); render(); });
 }
 $('#search').addEventListener('input', e => { S.q = e.target.value.trim().toLowerCase(); render(); });
@@ -530,6 +617,10 @@ function designerStats(name, now){
     done:mine.filter(r => r.Status === 'Completed' && new Date(r.CompletedAt || r.UpdatedAt) >= monthStart).length,
     load:open.reduce((n, r) => n + ((DUE_RULES[r.Priority] || DUE_RULES.Normal).days || 1), 0) };
   SIDE_STATS.forEach(([status]) => { st[status] = open.filter(r => r.Status === status).length; });
+  const since = new Date(new Date(now).getFullYear(), new Date(now).getMonth() - 2, 1);
+  const rated = (S.feedback || []).filter(f => f.ReceivedAt && f.Designer === name && new Date(f.ReceivedAt) >= since);
+  st.rating = rated.length ? rated.reduce((a, f) => a + Number(f.Average), 0) / rated.length : null;
+  st.rated = rated.length;
   return st;
 }
 function drawSide(now){
@@ -547,7 +638,7 @@ function drawSide(now){
   const tab = (key, title, st, sub) => `<button class="stab ${S.designer === key ? 'on' : ''}" data-d="${esc(key)}">
       <div class="stop"><span class="sname">${esc(title)}</span><span class="sopen" title="Open jobs">${st.open}</span></div>
       ${sub ? `<div class="ssub">${sub}</div>` : ''}
-      <div class="spills">${SIDE_STATS.map(([status, cls, label]) => pill(st[status], cls, label)).join('')}${pill(st.overdue, 'od', 'Overdue')}${pill(st.hold, 'hold', 'On hold')}${pill(st.done, 'done', 'Done this month')}
+      <div class="spills">${SIDE_STATS.map(([status, cls, label]) => pill(st[status], cls, label)).join('')}${pill(st.overdue, 'od', 'Overdue')}${pill(st.hold, 'hold', 'On hold')}${pill(st.done, 'done', 'Done this month')}${st.rating != null ? `<span class="sp rate" title="Rating from Sales / Engineering, last 3 months (${st.rated})">★ <b>${st.rating.toFixed(1)}</b></span>` : ''}
         ${!st.open && !st.overdue && !st.done && !st.hold ? '<span class="sfree">Free — no open jobs</span>' : ''}</div>
     </button>`;
   side.innerHTML = `<div class="side-head"><b>Designers</b><span>${allOpen.length} open job${allOpen.length === 1 ? '' : 's'}</span></div>
@@ -586,12 +677,14 @@ function render(){
   if (S.designer) rows = rows.filter(r => S.designer === '__none' ? !r.AssignedTo : r.AssignedTo === S.designer);
   if (S.q) rows = rows.filter(r => [r.ID, r.Client, r.Location, r.AssignedTo, r.CreatedBy, r.Deliverables, r.Status].join(' ').toLowerCase().includes(S.q));
   drawSide(now);
+  $('#search').placeholder = S.filter === 'feedback' && !S.quick ? 'Search client, ID, designer, comment…' : 'Search client, ID, location…';
+  if (S.filter === 'feedback' && !S.quick) { $('#list').innerHTML = feedbackDashboard(); wireFeedbackDashboard(); return; }
   rows.sort((a, b) => {
     if (S.filter === 'done' && !S.quick) return new Date(b.CompletedAt || b.UpdatedAt) - new Date(a.CompletedAt || a.UpdatedAt);
     return urgRank[urgency(a, now)] - urgRank[urgency(b, now)] || new Date(a.Deadline) - new Date(b.Deadline) || prioRank[a.Priority] - prioRank[b.Priority];
   });
 
-  $('#list').innerHTML = rows.length ? rows.map(r => {
+  $('#list').innerHTML = rateCta() + (rows.length ? rows.map(r => {
     const u = urgency(r, now);
     const st = r.Status === 'Info Needed' ? 'Info' : r.Status === 'On Hold' ? 'Hold' : r.Status;
     const due = ['overdue','urgent','soon','ok'].includes(u) ? relDue(r) : r.Status === 'Completed' ? 'Done' : r.Status;
@@ -605,10 +698,12 @@ function render(){
         <span class="pill p-${esc(prioCls(r.Priority))}">${esc(r.Priority)}</span>
         <span class="pill s-${esc(st)}">${esc(r.Status)}</span>
         ${String(r.Deliverables || '').split(',').filter(Boolean).map(d => `<span class="pill">${esc(d.trim())}</span>`).join('')}
+        ${fbPill(r)}
         <span class="who ${r.AssignedTo || CLOSED.includes(r.Status) ? '' : 'none'}" style="margin-left:auto">${r.AssignedTo ? '✎ ' + esc(r.AssignedTo) : CLOSED.includes(r.Status) ? '' : 'Not assigned'}</span>
       </div>${r.Priority === 'Very Urgent' && r.UrgentReason ? `<div class="vu-reason">⚡ ${esc(r.UrgentReason)}</div>` : ''}</div>`;
-  }).join('') : `<div class="empty">${S.requests.length ? 'Nothing here.' : 'No design requests yet.' + (S.user.role !== 'designer' ? '<br>Tap “New request” to add the first one.' : '')}</div>`;
+  }).join('') : `<div class="empty">${S.requests.length ? 'Nothing here.' : 'No design requests yet.' + (S.user.role !== 'designer' ? '<br>Tap “New request” to add the first one.' : '')}</div>`);
   $('#list').querySelectorAll('.card').forEach(c => { c.onclick = () => openDetail(c.dataset.id); c.onkeydown = e => { if (e.key === 'Enter') openDetail(c.dataset.id); }; });
+  wireFbActions($('#list'));
 }
 
 /* ---------------- modal helpers ---------------- */
@@ -740,7 +835,8 @@ async function openDetail(id){
   const r = S.requests.find(x => x.ID === id); if (!r) return;
   S.open = id;
   const role = S.user.role;
-  const isSales = role === 'sales', isLead = role === 'lead', isAssignee = role === 'designer' && r.AssignedTo === S.user.name;
+  // Sales can edit any request; Engineering can edit the requests they raised
+  const isSales = role === 'sales' || (role === 'engineering' && meIs(r.CreatedBy)), isLead = role === 'lead', isAssignee = role === 'designer' && r.AssignedTo === S.user.name;
   const u = urgency(r);
   const designers = S.team.filter(m => m.team.toLowerCase() === 'design');
   const statusOpts = isLead ? STATUSES : isAssignee ? ['Assigned','In Progress','Info Needed','Review','Completed'] : isSales ? [r.Status,'On Hold','Cancelled','New'].filter((v,i,a) => a.indexOf(v) === i) : [r.Status];
@@ -754,9 +850,9 @@ async function openDetail(id){
     <h2>${esc(r.Client)}</h2>
     <div class="sub">${esc(r.ID)} · requested by ${esc(r.CreatedBy)} · ${esc(fmtDate(r.Created))}</div>
     ${banner}
-    <h3 style="font-size:14px;margin:0;color:var(--navy)">Request (Sales)</h3>
+    <h3 style="font-size:14px;margin:0;color:var(--navy)">Request</h3>
     ${requestFields(r, isSales)}
-    ${isSales ? '' : '<div class="lock">🔒 Deadline, priority and request details are set by the Sales team.</div>'}
+    ${isSales ? '' : '<div class="lock">🔒 Deadline, priority and request details are set by the person who raised the request.</div>'}
 
     <div class="section"><h3>Design</h3>
       <div class="grid2">
@@ -770,6 +866,7 @@ async function openDetail(id){
       <textarea id="f-DesignNotes" ${isLead || isAssignee ? '' : 'disabled'} placeholder="Progress, questions for sales, file location…">${esc(r.DesignNotes)}</textarea>
       ${r.AssignedAt ? `<div class="lock">Assigned ${esc(fmtDate(r.AssignedAt))}${r.CompletedAt ? ' · completed ' + esc(fmtDate(r.CompletedAt)) : ''}</div>` : ''}
     </div>
+    ${fbSection(r)}
     <div class="actions"><button class="btn alt" onclick="closeModal()">Close</button>${role === 'management' ? '' : '<button class="btn" id="saveBtn">Save changes</button>'}</div>
     ${role === 'management' ? '<div class="lock">👁 Management view — you can read everything and add comments.</div>' : ''}
 
@@ -779,6 +876,7 @@ async function openDetail(id){
     </div>`);
   const dueOpts = { isNew:false, excludeId:r.ID, origDeadline:r.Deadline, origPriority:r.Priority };
   if (isSales) wireDueRules(dueOpts);
+  wireFbActions($('#sheet'));
 
   if ($('#saveBtn')) $('#saveBtn').onclick = async (e) => {
     const changes = {};
@@ -964,12 +1062,15 @@ function buildReportCsv(){
   const rows = reportRows();
   const dt = v => { if (!v) return ''; const d = new Date(v); return isNaN(d) ? '' : ymd(d) + ' ' + d.toTimeString().slice(0, 5); };
   const cell = v => { let s = String(v ?? ''); if (/^[=+\-@]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; };
-  const head = ['ID','Requested on','Requested by','Client / project','Location','System kW','Project type','Outputs','Priority','Deadline','Assigned to','Assigned on','Status','Completed on','Result','Days to complete','Very urgent reason','Sales notes','Design notes'];
+  const fbHead = k => [k + ' rating', k + ' rated by', k + ' average (of 5)'].concat(FB_POINTS.map(p => k + ': ' + p[1]), [k + ' comment']);
+  const head = ['ID','Requested on','Requested by','Client / project','Location','System kW','Project type','Outputs','Priority','Deadline','Assigned to','Assigned on','Status','Completed on','Result','Days to complete','Very urgent reason','Sales notes','Design notes',
+    'Handed over to Engineering'].concat(fbHead('Requester'), fbHead('Engineering'));
   const lines = [head.map(cell).join(',')];
   rows.forEach(r => {
     const x = jobResult(r);
     lines.push([r.ID, dt(r.Created), r.CreatedBy, r.Client, r.Location, r.SystemKW, r.ProjectType, r.Deliverables, r.Priority, dt(r.Deadline),
-      r.AssignedTo, dt(r.AssignedAt), r.Status, dt(r.CompletedAt), x.text, x.days != null ? x.days.toFixed(1) : '', r.UrgentReason, r.SalesNotes, r.DesignNotes].map(cell).join(','));
+      r.AssignedTo, dt(r.AssignedAt), r.Status, dt(r.CompletedAt), x.text, x.days != null ? x.days.toFixed(1) : '', r.UrgentReason, r.SalesNotes, r.DesignNotes,
+      dt(r.HandoverAt)].concat(fbCsv(r.ID)).map(cell).join(','));
   });
   return { blob:new Blob(['﻿' + lines.join('\r\n')], { type:'text/csv;charset=utf-8' }), name:reportFileName('csv') };
 }
@@ -1115,11 +1216,14 @@ async function buildReportPdf(){
   heading('Designer performance');
   const dRows = [...by('AssignedTo')].sort((a, b) => (a[0] ? 0 : 1) - (b[0] ? 0 : 1) || b[1].length - a[1].length).map(([name, list]) => {
     const st = statsOf(list);
+    const fr = (S.feedback || []).filter(f => f.ReceivedAt && list.some(r => r.ID === f.ID)), fa = fr.length ? fr.reduce((a, f) => a + Number(f.Average), 0) / fr.length : null;
     return [{ t:name || 'Not assigned', bold:!!name, color:name ? C.ink : C.red }, st.total, st.completed, st.onTime, st.late || '0',
-      st.open, st.overdue ? { t:st.overdue, bold:true, color:C.red } : '0', rateCell(st), fmtAvg(st.avg)];
+      st.open, st.overdue ? { t:st.overdue, bold:true, color:C.red } : '0', rateCell(st),
+      fa == null ? '-' : { t:fa.toFixed(1) + ' / 5 (' + fr.length + ')', bold:true, color: fa >= 4 ? C.green : fa >= 3 ? C.amber : C.red }, fmtAvg(st.avg)];
   });
-  const dCols = [{ h:'Designer', w:186 }, { h:'Jobs', w:70, align:'right' }, { h:'Completed', w:76, align:'right' }, { h:'On time', w:70, align:'right' },
-    { h:'Late', w:66, align:'right' }, { h:'Still open', w:70, align:'right' }, { h:'Overdue now', w:80, align:'right' }, { h:'On-time rate', w:80, align:'right' }, { h:'Avg time to complete', w:CW - 698, align:'right' }];
+  const dCols = [{ h:'Designer', w:118 }, { h:'Jobs', w:58, align:'right' }, { h:'Completed', w:70, align:'right' }, { h:'On time', w:62, align:'right' },
+    { h:'Late', w:56, align:'right' }, { h:'Still open', w:66, align:'right' }, { h:'Overdue now', w:72, align:'right' }, { h:'On-time rate', w:72, align:'right' },
+    { h:'Team rating', w:84, align:'right' }, { h:'Avg time to complete', w:CW - 658, align:'right' }];
   table(dCols, dRows);
 
   // ---- requests by sales person
@@ -1130,6 +1234,22 @@ async function buildReportPdf(){
   });
   table([{ h:'Sales person', w:186 }, { h:'Requests', w:80, align:'right' }, { h:'High or above', w:90, align:'right' }, { h:'Completed', w:86, align:'right' },
     { h:'Still open', w:86, align:'right' }, { h:'Overdue now', w:86, align:'right' }, { h:'Cancelled', w:86, align:'right' }, { h:'On-time rate', w:CW - 700, align:'right' }], sRows);
+
+  // ---- feedback from Sales / Engineering
+  const fbRows = (S.feedback || []).filter(f => f.ReceivedAt && rows.some(r => r.ID === f.ID));
+  if (fbRows.length) {
+    const mean = (l, k) => l.length ? l.reduce((a, f) => a + Number(f[k]), 0) / l.length : null;
+    const sc = v => v == null ? '-' : ({ t:Number(v).toFixed(Number(v) % 1 ? 1 : 0), bold:true, color: v >= 4 ? C.green : v >= 3 ? C.amber : C.red });
+    heading(`Feedback on the design work (${fbRows.length} rating${fbRows.length === 1 ? '' : 's'})`);
+    const grpRow = (label, l) => [{ t:label + ' (' + l.length + ')', bold:true }].concat(FB_POINTS.map(p => sc(mean(l, p[0]))), [sc(mean(l, 'Average'))]);
+    table([{ h:'Average from', w:170 }].concat(FB_POINTS.map(p => ({ h:p[1], w:(CW - 170 - 90) / 5, align:'right' })), [{ h:'All points', w:90, align:'right' }]),
+      [grpRow('Requesters (Sales / Engineering)', fbRows.filter(f => f.Kind === 'Requester')), grpRow('Engineering after handover', fbRows.filter(f => f.Kind === 'Engineering')), grpRow('All ratings', fbRows)]
+        .filter(r => !/\(0\)/.test(r[0].t)));
+    table([{ h:'ID', w:44 }, { h:'Client', w:112 }, { h:'Designer', w:62 }, { h:'Rated by', w:78 }].concat(['Quality', 'Accuracy', 'On time', 'Comm.', 'Overall'].map(h => ({ h, w:48, align:'right' })),
+      [{ h:'Avg', w:38, align:'right' }, { h:'Comment', w:CW - 574 }]),
+      fbRows.sort((a, b) => new Date(b.ReceivedAt) - new Date(a.ReceivedAt)).map(f => [{ t:f.ID, bold:true }, f.Client, f.Designer || '-',
+        (f.Kind === 'Engineering' ? 'Eng: ' : '') + f.RatedBy].concat(FB_POINTS.map(p => sc(f[p[0]])), [sc(f.Average), f.Comment || '-'])), { size:7.2 });
+  }
 
   // ---- full job list
   heading(`Job list (${rows.length})`);
@@ -1163,6 +1283,215 @@ async function buildReportPdf(){
 }
 
 /* =========================================================
+   FEEDBACK — Sales / Engineering rate the design work
+   • Job Completed            → the person who requested it is asked to rate it
+   • Handed over to Engineering → Engineering is asked to rate the drawings
+   • Not rated after 2 working days → one reminder
+   ========================================================= */
+const FB_POINTS = [['Quality','Quality of drawings'], ['Accuracy','Accuracy'], ['OnTime','On-time delivery'], ['Communication','Communication'], ['Overall','Overall satisfaction']];
+const FB_HINTS = { Quality:'Clear, complete, easy to use', Accuracy:'Correct details, nothing missing or wrong', OnTime:'Ready when promised',
+  Communication:'Kept you informed, easy to reach', Overall:'Your overall experience with the design team' };
+const FB_WORDS = ['', 'Poor', 'Fair', 'Good', 'Very good', 'Excellent'];
+const FBV = { period:'last3' };
+const isRequesterRole = () => S.user && (S.user.role === 'sales' || S.user.role === 'engineering');
+const meIs = n => String(n || '').toLowerCase() === S.user.name.toLowerCase();
+
+function fbOf(id, kind){ return (S.feedback || []).find(f => f.ID === id && f.Kind === kind); }
+function reqOf(id){ return S.requests.find(r => r.ID === id) || {}; }
+/** Ratings this user still has to give */
+function myPendingRatings(){
+  return (S.feedback || []).filter(f => !f.ReceivedAt && (
+    (f.Kind === 'Requester' && meIs(f.Rater)) ||
+    (f.Kind === 'Engineering' && S.user.role === 'engineering' && !meIs(reqOf(f.ID).CreatedBy))
+  )).sort((a, b) => new Date(a.AskedAt) - new Date(b.AskedAt));
+}
+function canRate(r, kind){
+  if (r.Status !== 'Completed') return false;
+  if (kind === 'Requester') return meIs(r.CreatedBy);
+  return S.user.role === 'engineering' && !meIs(r.CreatedBy);
+}
+function canHandover(r){
+  return r.Status === 'Completed' && !r.HandoverAt && S.user.role !== 'management' &&
+    (S.user.role === 'lead' || (S.user.role === 'designer' && r.AssignedTo === S.user.name) || meIs(r.CreatedBy));
+}
+function starsHtml(v){
+  const n = Math.max(0, Math.min(5, Math.round(Number(v) || 0)));
+  return `<span class="stars" aria-label="${esc(v)} out of 5">${'★'.repeat(n)}<span class="off">${'★'.repeat(5 - n)}</span></span>`;
+}
+const scoreColor = v => v >= 4 ? 'var(--green)' : v >= 3 ? 'var(--accent)' : 'var(--red)';
+const kindName = k => k === 'Engineering' ? 'Engineering' : 'Requester';
+
+function fbPill(r){
+  if (r.Status !== 'Completed') return '';
+  const a = fbOf(r.ID, 'Requester'), e = fbOf(r.ID, 'Engineering'), out = [];
+  if (a && a.ReceivedAt) out.push(`<span class="pill fb-ok" title="Rating from ${esc(a.RatedBy)}">★ ${esc(Number(a.Average).toFixed(1))}</span>`);
+  else if (a) out.push(`<span class="pill ${meIs(a.Rater) ? 'fb-todo' : 'fb-wait'}">${meIs(a.Rater) ? '⭐ Rate this job' : 'Rating awaited'}</span>`);
+  if (e && e.ReceivedAt) out.push(`<span class="pill fb-ok" title="Engineering rating by ${esc(e.RatedBy)}">🔧 ★ ${esc(Number(e.Average).toFixed(1))}</span>`);
+  else if (r.HandoverAt) out.push(`<span class="pill ${canRate(r, 'Engineering') ? 'fb-todo' : 'fb-wait'}">🔧 ${canRate(r, 'Engineering') ? 'Rate drawings' : 'With Engineering'}</span>`);
+  return out.join('');
+}
+
+/* ---- rating block inside a job ---- */
+function ratingBlock(r, kind){
+  const f = fbOf(r.ID, kind), title = kind === 'Engineering' ? '🔧 Engineering rating' : '⭐ Rating from ' + esc(r.CreatedBy) + ' (requester)';
+  if (f && f.ReceivedAt) return `<div class="fb-got"><div class="fb-kind">${title}</div>
+      <div class="fb-avg"><b>${esc(Number(f.Average).toFixed(1))}</b><div>${starsHtml(f.Average)}<small>by ${esc(f.RatedBy)} · ${esc(fmtDate(f.ReceivedAt))}</small></div>
+        ${meIs(f.RatedBy) ? `<button class="btn alt sm" data-rate="${esc(r.ID)}|${kind}">Change</button>` : ''}</div>
+      ${FB_POINTS.map(([k, l]) => `<div class="fb-bar"><span>${l}</span>${starsHtml(f[k])}<b>${esc(f[k])}</b></div>`).join('')}
+      ${f.Comment ? `<p class="fb-cmt">“${esc(f.Comment)}”</p>` : ''}</div>`;
+  if (kind === 'Requester') {
+    return `<div class="fb-got"><div class="fb-kind">${title}</div>
+      ${canRate(r, kind) ? `<div class="fb-status">How did the design team do on this job? It takes 1 minute.</div><div class="fb-act"><button class="btn accent" data-rate="${esc(r.ID)}|Requester">⭐ Rate this job</button></div>`
+        : `<div class="fb-status">Waiting for ${esc(r.CreatedBy)} to rate it${f && f.RemindedAt ? ' (reminded ' + esc(fmtDate(f.RemindedAt)) + ')' : ''}.</div>`}</div>`;
+  }
+  // Engineering
+  const ho = r.HandoverAt ? `Handed over ${esc(fmtDate(r.HandoverAt))} by ${esc(r.HandoverBy)}. ` : '';
+  return `<div class="fb-got"><div class="fb-kind">${title}</div>
+    <div class="fb-status">${ho}${canRate(r, kind) ? 'Rate the drawings once you use them.' : r.HandoverAt ? 'Waiting for Engineering to rate the drawings' + (f && f.RemindedAt ? ' (reminded ' + esc(fmtDate(f.RemindedAt)) + ')' : '') + '.' : 'Not handed over to Engineering yet.'}</div>
+    <div class="fb-act">${canRate(r, kind) ? `<button class="btn accent" data-rate="${esc(r.ID)}|Engineering">🔧 Rate the drawings</button>` : ''}
+      ${canHandover(r) ? `<button class="btn" data-handover="${esc(r.ID)}">🔧 Hand over to Engineering</button>` : ''}</div></div>`;
+}
+function fbSection(r){
+  if (r.Status !== 'Completed' && !fbOf(r.ID, 'Requester') && !fbOf(r.ID, 'Engineering')) return '';
+  return `<div class="section fb-sec"><h3>Feedback on the design work</h3>${ratingBlock(r, 'Requester')}${ratingBlock(r, 'Engineering')}</div>`;
+}
+function wireFbActions(root){
+  if (!root) return;
+  root.querySelectorAll('[data-rate]').forEach(b => b.onclick = e => { e.stopPropagation(); const [id, kind] = b.dataset.rate.split('|'); openRate(id, kind); });
+  root.querySelectorAll('[data-handover]').forEach(b => b.onclick = e => {
+    e.stopPropagation();
+    const id = b.dataset.handover;
+    if (!confirm('Hand ' + id + ' over to Engineering? The Engineering team gets a notification to rate the drawings.')) return;
+    busyBtn(b, async () => { await api('handover', { id }); toast('Handed over — Engineering will be asked to rate it'); await refresh(false); if (S.open === id) openDetail(id); });
+  });
+}
+
+/* ---- the rating form ---- */
+function openRate(id, kind){
+  const r = reqOf(id); if (!r.ID) return;
+  const old = fbOf(id, kind), sc = {};
+  if (old && old.ReceivedAt && meIs(old.RatedBy)) FB_POINTS.forEach(([k]) => { sc[k] = Number(old[k]); });
+  S.open = id;
+  openModal(`<button class="close" onclick="closeModal()" aria-label="Close">×</button>
+    <h2>${kind === 'Engineering' ? '🔧 Rate the drawings' : '⭐ Rate the design work'}</h2>
+    <div class="sub">${esc(r.ID)} · ${esc(r.Client)}${r.AssignedTo ? ' · designer ' + esc(r.AssignedTo) : ''}</div>
+    ${FB_POINTS.map(([k, l]) => `<div class="rq"><div class="rq-t"><b>${l}</b><small>${FB_HINTS[k]}</small></div>
+      <div class="rstars" role="radiogroup" aria-label="${l}" data-k="${k}">${[1,2,3,4,5].map(n => `<button type="button" role="radio" aria-checked="false" aria-label="${n} — ${FB_WORDS[n]}" data-n="${n}">★</button>`).join('')}<span class="rword"></span></div></div>`).join('')}
+    <label for="rate-cmt">Comment ${kind === 'Engineering' ? '(what worked on site, what to improve)' : '(optional)'}</label>
+    <textarea id="rate-cmt" maxlength="1000" placeholder="Anything the design team should keep doing or do better?">${esc(old && meIs(old.RatedBy) ? old.Comment : '')}</textarea>
+    <div class="actions"><button class="btn alt" id="rate-back">Back</button><button class="btn accent" id="rate-send" disabled>Send rating</button></div>
+    <div class="lock" id="rate-left"></div>`);
+  const upd = () => { const left = FB_POINTS.filter(([k]) => !sc[k]).length; $('#rate-send').disabled = left > 0;
+    $('#rate-left').textContent = left ? left + ' point' + (left > 1 ? 's' : '') + ' left — tap the stars' : 'Ready to send'; };
+  $('#sheet').querySelectorAll('.rstars').forEach(g => {
+    const k = g.dataset.k, btns = [...g.querySelectorAll('button')];
+    const paint = n => { btns.forEach((b, i) => { b.classList.toggle('on', i < n); b.setAttribute('aria-checked', i === n - 1 ? 'true' : 'false'); }); g.querySelector('.rword').textContent = FB_WORDS[n] || ''; };
+    btns.forEach((b, i) => b.onclick = () => { sc[k] = i + 1; paint(i + 1); upd(); });
+    paint(sc[k] || 0);
+  });
+  upd();
+  $('#rate-back').onclick = () => openDetail(id);
+  $('#rate-send').onclick = e => busyBtn(e.currentTarget, async () => {
+    S.feedback = await api('rate', { id, kind, scores:sc, comment:$('#rate-cmt').value.trim() });
+    toast('Thank you — rating saved'); render(); openDetail(id);
+  });
+}
+
+/* ---- "please rate" strip at the top of the list ---- */
+function rateCta(){
+  const p = myPendingRatings();
+  if (!p.length) return '';
+  const f = p[0];
+  return `<div class="rate-cta"><div><b>⭐ ${p.length === 1 ? '1 completed job is' : p.length + ' completed jobs are'} waiting for your rating</b>
+    <small>${esc(f.ID)} · ${esc(f.Client)}${p.length > 1 ? ' and ' + (p.length - 1) + ' more' : ''} — takes 1 minute</small></div>
+    <button class="btn accent" data-rate="${esc(f.ID)}|${f.Kind}">Rate now</button></div>`;
+}
+
+/* ---- the Feedback dashboard tab ---- */
+function fbPeriodStart(){
+  const n = new Date();
+  return FBV.period === 'thisMonth' ? new Date(n.getFullYear(), n.getMonth(), 1)
+       : FBV.period === 'last3' ? new Date(n.getFullYear(), n.getMonth() - 2, 1)
+       : FBV.period === 'thisYear' ? new Date(n.getFullYear(), 0, 1) : null;
+}
+function fbMean(list, k){ return list.length ? list.reduce((a, f) => a + Number(f[k]), 0) / list.length : null; }
+const f1 = v => v == null ? '–' : v.toFixed(1);
+function feedbackDashboard(){
+  const from = fbPeriodStart();
+  let rows = (S.feedback || []).filter(f => !from || new Date(f.AskedAt) >= from);
+  if (S.designer) rows = rows.filter(f => S.designer === '__none' ? !f.Designer : f.Designer === S.designer);
+  if (S.q) rows = rows.filter(f => [f.ID, f.Client, f.Designer, f.Rater, f.RatedBy, f.Comment].join(' ').toLowerCase().includes(S.q));
+  const got = rows.filter(f => f.ReceivedAt).sort((a, b) => new Date(b.ReceivedAt) - new Date(a.ReceivedAt));
+  const gotR = got.filter(f => f.Kind === 'Requester'), gotE = got.filter(f => f.Kind === 'Engineering');
+  const waiting = rows.filter(f => !f.ReceivedAt).sort((a, b) => new Date(a.AskedAt) - new Date(b.AskedAt));
+  const mine = myPendingRatings();
+  const periodName = { thisMonth:'this month', last3:'the last 3 months', thisYear:'this year', all:'all time' }[FBV.period];
+  const who = S.user.role === 'designer' ? 'your jobs' : isRequesterRole() ? 'your ratings' : S.designer ? (S.designer === '__none' ? 'not-assigned jobs' : S.designer + '’s jobs') : 'all designers';
+
+  const myCard = mine.length ? `<div class="fb-card fb-mine"><h3>⭐ Waiting for your rating <small>${mine.length}</small></h3>
+      ${mine.map(f => `<div class="fb-item" data-open="${esc(f.ID)}" tabindex="0"><div class="fb-main"><div class="t">${esc(f.Client)}</div>
+        <div class="m">${esc(f.ID)} · ${esc(f.Designer || 'Not assigned')} · ${f.Kind === 'Engineering' ? 'handed over' : 'completed'} ${esc(fmtDate(f.AskedAt))}</div></div>
+        <button class="btn accent sm" data-rate="${esc(f.ID)}|${f.Kind}">${f.Kind === 'Engineering' ? '🔧 Rate' : '⭐ Rate'}</button></div>`).join('')}</div>` : '';
+
+  if (!(S.feedback || []).length) return `<div class="fb">${myCard}<div class="fb-card"><h3>⭐ Feedback on the design work</h3>
+    <div class="fb-empty">No ratings yet. When a job is marked <b>Completed</b>, the person who requested it is asked to rate it. When a job is <b>handed over to Engineering</b>, Engineering is asked to rate the drawings.
+    Each rating scores 5 points from 1 to 5: quality of drawings, accuracy, on-time delivery, communication and overall satisfaction.</div></div></div>`;
+
+  const tiles = `<div class="fb-tiles">
+      <div class="fb-tile"><b>${f1(fbMean(got, 'Average'))}<small> / 5</small></b>${got.length ? starsHtml(fbMean(got, 'Average')) : ''}<span>Average rating · ${got.length} rating${got.length === 1 ? '' : 's'}</span></div>
+      <div class="fb-tile"><b>${f1(fbMean(gotR, 'Average'))}</b><span>From requesters (Sales / Engineering) · ${gotR.length}</span></div>
+      <div class="fb-tile"><b>${f1(fbMean(gotE, 'Average'))}</b><span>From Engineering after handover · ${gotE.length}</span></div>
+      <div class="fb-tile ${waiting.length ? 'warn' : ''}"><b>${waiting.length}</b><span>Ratings still missing</span></div>
+    </div>`;
+  const bars = got.length ? `<div class="fb-legend"><span>All</span><span title="From the person who requested the job">Req.</span><span title="From Engineering after handover">Eng.</span></div>` + FB_POINTS.map(([k, l]) => { const v = fbMean(got, k);
+      return `<div class="fb-bar fb-bar3"><span>${l}</span><div class="fb-track"><div class="fb-fill" style="width:${(v / 5 * 100).toFixed(1)}%;background:${scoreColor(v)}"></div></div><b>${v.toFixed(1)}</b><i>${f1(fbMean(gotR, k))}</i><i>${f1(fbMean(gotE, k))}</i></div>`; }).join('')
+    : '<div class="fb-empty">No ratings in this period.</div>';
+  const byD = new Map(); got.forEach(f => { const k = f.Designer || 'Not assigned'; if (!byD.has(k)) byD.set(k, []); byD.get(k).push(f); });
+  const dl = [...byD].map(([n, l]) => ({ n, l, a:fbMean(l, 'Average'), r:fbMean(l.filter(f => f.Kind === 'Requester'), 'Average'), e:fbMean(l.filter(f => f.Kind === 'Engineering'), 'Average'),
+    weak:FB_POINTS.map(([k, lab]) => [lab, fbMean(l, k)]).sort((x, y) => x[1] - y[1])[0] })).sort((x, y) => y.a - x.a);
+  const second = `<div class="fb-card"><h3>By designer</h3>${dl.length ? `<div class="fb-scroll"><table class="fb-tbl"><thead><tr><th>Designer</th><th class="n">Ratings</th><th class="n">Requester</th><th class="n">Eng.</th><th class="n">Overall</th><th>Lowest point</th></tr></thead><tbody>
+      ${dl.map(x => `<tr><td><b>${esc(x.n)}</b></td><td class="n">${x.l.length}</td><td class="n">${f1(x.r)}</td><td class="n">${f1(x.e)}</td><td class="n"><b style="color:${scoreColor(x.a)}">${x.a.toFixed(1)}</b> ★</td><td>${esc(x.weak[0])} (${x.weak[1].toFixed(1)})</td></tr>`).join('')}</tbody></table></div>` : '<div class="fb-empty">No ratings in this period.</div>'}</div>`;
+  const others = waiting.filter(f => !mine.includes(f));
+  const waitHtml = others.length && !isRequesterRole() ? `<div class="fb-card"><h3>Ratings still missing <small>${others.length}</small></h3>
+      ${others.map(f => `<div class="fb-item" data-open="${esc(f.ID)}" tabindex="0"><div class="fb-main"><div class="t">${esc(f.Client)}</div>
+        <div class="m">${esc(f.ID)} · ${esc(f.Designer || 'Not assigned')} · waiting for <b>${esc(f.Kind === 'Engineering' ? 'Engineering' : f.Rater)}</b> since ${esc(fmtDate(f.AskedAt))}${f.RemindedAt ? ' · reminded' : ''}</div></div></div>`).join('')}</div>` : '';
+  const gotHtml = `<div class="fb-card"><h3>Latest ratings <small>${got.length}</small></h3>${got.length ? got.map(f => `
+    <div class="fb-item ${Number(f.Average) < 3 ? 'low' : ''}" data-open="${esc(f.ID)}" tabindex="0">
+      <div class="fb-score"><b style="color:${scoreColor(Number(f.Average))}">${esc(Number(f.Average).toFixed(1))}</b>${starsHtml(f.Average)}</div>
+      <div class="fb-main"><div class="t">${esc(f.Client)} <span class="pill ${f.Kind === 'Engineering' ? 'fb-eng' : 'fb-req'}">${f.Kind === 'Engineering' ? '🔧 Engineering' : 'Requester'}</span></div>
+        <div class="m">${esc(f.ID)} · designer ${esc(f.Designer || '—')} · by ${esc(f.RatedBy)} · ${esc(fmtDate(f.ReceivedAt))}</div>
+        <div class="fb-pts">${FB_POINTS.map(([k, l]) => `<span>${l.replace(' satisfaction', '').replace(' of drawings', '').replace('On-time delivery', 'On time')} <b style="color:${scoreColor(Number(f[k]))}">${esc(f[k])}</b></span>`).join('')}</div>
+        ${f.Comment ? `<p class="fb-cmt">“${esc(f.Comment)}”</p>` : ''}</div></div>`).join('') : '<div class="fb-empty">No ratings in this period yet.</div>'}</div>`;
+
+  return `<div class="fb">
+    <div class="fb-head"><h2>⭐ Feedback on the design work<small>Asked ${periodName} · ${esc(who)}</small></h2>
+      <select id="fb-period" aria-label="Period"><option value="thisMonth">This month</option><option value="last3">Last 3 months</option><option value="thisYear">This year</option><option value="all">All time</option></select></div>
+    ${myCard}${tiles}
+    <div class="fb-cols"><div class="fb-card"><h3>Scores by point <small>average of 5</small></h3>${bars}</div>${second}</div>
+    ${waitHtml}${gotHtml}
+  </div>`;
+}
+function wireFeedbackDashboard(){
+  const sel = $('#fb-period'); if (sel) { sel.value = FBV.period; sel.onchange = () => { FBV.period = sel.value; render(); }; }
+  $('#list').querySelectorAll('.fb-item').forEach(el => {
+    el.onclick = () => openDetail(el.dataset.open);
+    el.onkeydown = e => { if (e.key === 'Enter' && e.target === el) openDetail(el.dataset.open); };
+  });
+  wireFbActions($('#list'));
+}
+function fbCsv(id){
+  const cols = [];
+  ['Requester', 'Engineering'].forEach(kind => {
+    const f = fbOf(id, kind);
+    const st = !f ? '' : f.ReceivedAt ? 'Rated' : 'Waiting';
+    cols.push(st, f && f.ReceivedAt ? f.RatedBy : '', f && f.ReceivedAt ? Number(f.Average).toFixed(1) : '');
+    FB_POINTS.forEach(([k]) => cols.push(f && f.ReceivedAt ? f[k] : ''));
+    cols.push(f && f.ReceivedAt ? f.Comment || '' : '');
+  });
+  return cols;
+}
+
+/* =========================================================
    TEAM — Design Head adds / removes members
    ========================================================= */
 async function openTeam(){
@@ -1173,9 +1502,10 @@ async function openTeam(){
 }
 function drawTeam(d){
   if (!$('#teamBody')) return;
-  const groups = ['Design', 'Sales', 'Management'];
-  const keyNote = { Sales:'Sales key', Design:'Design key', Management:'Management key' };
-  const can = { Design:'Takes design jobs, updates status and notes', Sales:'Adds requests, sets priority and deadline', Management:'Sees all jobs and reports, can comment' };
+  const groups = ['Design', 'Sales', 'Engineering', 'Management'];
+  const keyNote = { Sales:'Sales key', Engineering:'Engineering key', Design:'Design key', Management:'Management key' };
+  const can = { Design:'Takes design jobs, updates status and notes', Sales:'Adds requests, sets priority and deadline, rates finished jobs',
+    Engineering:'Adds requests, rates the drawings after handover', Management:'Sees all jobs and reports, can comment' };
   $('#teamBody').innerHTML = (d.pushReady === false ? '<div class="banner soon" style="font-weight:500">🔕 App notifications are not set up yet — see “Phone notifications” in the setup guide (Firebase, about 10 minutes).</div>' : '') + groups.map(g => {
     const list = d.members.filter(m => m.team.toLowerCase() === g.toLowerCase());
     return `<div class="tm-group"><div class="tm-head"><b>${g}</b><span>${can[g]}</span></div>
@@ -1188,7 +1518,7 @@ function drawTeam(d){
     <div class="section"><h3>Add a member</h3>
       <div class="grid2">
         <div><label for="tm-name">Name (as it should appear)</label><input id="tm-name" type="text" maxlength="60" placeholder="e.g. Sachini"></div>
-        <div><label for="tm-team">Team</label><select id="tm-team"><option>Design</option><option>Sales</option><option>Management</option></select></div>
+        <div><label for="tm-team">Team</label><select id="tm-team"><option>Design</option><option>Sales</option><option>Engineering</option><option>Management</option></select></div>
       </div>
       <div class="actions"><button class="btn accent" id="tm-add">Add member</button></div>
     </div>
@@ -1354,32 +1684,66 @@ const Demo = (() => {
   const K = 'regen-drt-demo';
   const team = [
     { name:'Uditha', team:'Design', lead:true }, { name:'Nimal', team:'Design', lead:false }, { name:'Sachini', team:'Design', lead:false },
-    { name:'Kavish', team:'Sales', lead:false }, { name:'Dilan', team:'Sales', lead:false },
+    { name:'Kavish', team:'Sales', lead:false }, { name:'Dilan', team:'Sales', lead:false }, { name:'Ruwan', team:'Engineering', lead:false },
     { name:'Mr Champika', team:'Management', lead:false }
   ];
   const teamAdmin = d => ({ members:team.map(m => ({ ...m, active:true, openJobs:d.req.filter(r => r.AssignedTo === m.name && WORKLOAD_STATUSES.includes(r.Status)).length })),
-    keys:{ Sales:'S-DEMO01', Design:'D-DEMO02', Management:'M-DEMO03' } });
+    keys:{ Sales:'S-DEMO01', Engineering:'E-DEMO04', Design:'D-DEMO02', Management:'M-DEMO03' } });
   const H = 36e5, now = () => new Date().toISOString();
   function seed(){
-    const t = Date.now(), at = h => new Date(t + h * H).toISOString();
+    const t = Math.floor(Date.now() / 6e4) * 6e4, at = h => new Date(t + h * H).toISOString();
     const rows = [
       ['DR-0001','Kavish','JJ Mills – Factory roof','Biyagama','150','Industrial','Roof layout, SLD, Structure, BOQ','Urgent',at(-5),'Client wants 3 phase, check transformer capacity.','Nimal','In Progress'],
       ['DR-0002','Dilan','Perera residence','Kandy','10','Domestic hybrid','Roof layout, SLD, BOQ','High',at(18),'Hybrid with 10 kWh battery.','Sachini','Assigned'],
       ['DR-0003','Kavish','St. Mary\'s School','Negombo','40','Commercial','Roof layout, Proposal','Normal',at(40),'Two buildings, asbestos roof on hall.','','New'],
       ['DR-0004','Dilan','Fernando house','Moratuwa','5','Domestic on-grid','Roof layout, SLD','Normal',at(120),'','Nimal','Info Needed'],
-      ['DR-0005','Kavish','Green Tea Factory','Nuwara Eliya','100','Industrial','Roof layout, SLD, Structure, BOQ, Yield report','High',at(-30),'','Sachini','Completed']
+      ['DR-0005','Kavish','Green Tea Factory','Nuwara Eliya','100','Industrial','Roof layout, SLD, Structure, BOQ, Yield report','High',at(-30),'','Sachini','Completed'],
+      ['DR-0006','Dilan','Silva residence','Gampaha','8','Domestic on-grid','Roof layout, SLD, Proposal','Normal',at(-260),'','Nimal','Completed'],
+      ['DR-0007','Kavish','Lanka Hardware Stores','Kurunegala','30','Commercial','Roof layout, SLD, BOQ','Normal',at(-80),'','Nimal','Completed'],
+      ['DR-0008','Ruwan','Wijesinghe house – re-design','Panadura','6','Domestic hybrid','Roof layout, SLD','High',at(-20),'Site found a new shade tree — re-layout needed.','Sachini','Completed']
     ];
+    const done = { 'DR-0005':-34, 'DR-0006':-264, 'DR-0007':-86, 'DR-0008':-22 };
     const req = rows.map(r => ({ ID:r[0], Created:at(-72), CreatedBy:r[1], Client:r[2], Location:r[3], SystemKW:r[4], ProjectType:r[5], Deliverables:r[6], Priority:r[7], Deadline:r[8], SalesNotes:r[9],
-      AssignedTo:r[10], AssignedAt:r[10] ? at(-48) : '', Status:r[11], DesignNotes:r[11] === 'Info Needed' ? 'Need roof photos and CEB account number.' : '', CompletedAt:r[11] === 'Completed' ? at(-34) : '', UpdatedAt:at(-2), UpdatedBy:'Uditha', AlertStage:'' }));
+      AssignedTo:r[10], AssignedAt:r[10] ? at(-48) : '', Status:r[11], DesignNotes:r[11] === 'Info Needed' ? 'Need roof photos and CEB account number.' : '', CompletedAt:r[11] === 'Completed' ? at(done[r[0]] || -34) : '', UpdatedAt:at(-2), UpdatedBy:'Uditha', AlertStage:'', HandoverAt:'', HandoverBy:'' }));
+    req.filter(r => done[r.ID] < -200).forEach(r => { r.Created = at(done[r.ID] - 100); });
+    const R_ = id => req.find(r => r.ID === id);
+    Object.assign(R_('DR-0005'), { HandoverAt:at(-30), HandoverBy:'Sachini' });
+    Object.assign(R_('DR-0006'), { HandoverAt:at(-200), HandoverBy:'Dilan' });
     const log = req.map(r => ({ id:r.ID, time:r.Created, by:r.CreatedBy, action:'Created', detail:r.Priority + ' · due ' + fmtDate(r.Deadline) }));
-    return { req, log };
+    const fbRow = (r, kind, o) => Object.assign({ Key:r.ID + '|' + kind, ID:r.ID, Client:r.Client, Designer:r.AssignedTo, Kind:kind, Rater:kind === 'Requester' ? r.CreatedBy : 'Engineering team',
+      AskedAt:kind === 'Requester' ? r.CompletedAt : r.HandoverAt, AskedBy:'', RemindedAt:'', ReceivedAt:'', RatedBy:'', Quality:'', Accuracy:'', OnTime:'', Communication:'', Overall:'', Average:'', Comment:'' }, o || {});
+    const fb = [
+      fbRow(R_('DR-0005'), 'Requester', { ReceivedAt:at(-31), RatedBy:'Kavish', Quality:5, Accuracy:4, OnTime:3, Communication:5, Overall:4, Average:4.2, Comment:'Clear drawings and BOQ. Needed it a day earlier for the client meeting.' }),
+      fbRow(R_('DR-0005'), 'Engineering', { ReceivedAt:at(-8), RatedBy:'Ruwan', Quality:4, Accuracy:3, OnTime:4, Communication:4, Overall:4, Average:3.8, Comment:'Two cable sizes on the SLD had to be checked on site.' }),
+      fbRow(R_('DR-0006'), 'Requester', { ReceivedAt:at(-250), RatedBy:'Dilan', Quality:5, Accuracy:5, OnTime:5, Communication:5, Overall:5, Average:5, Comment:'Fast and clear — client signed the same week.' }),
+      fbRow(R_('DR-0006'), 'Engineering', { RemindedAt:at(-150) }),
+      fbRow(R_('DR-0007'), 'Requester'),
+      fbRow(R_('DR-0008'), 'Requester')
+    ];
+    return { req, log, fb };
   }
-  const load = () => { try { return JSON.parse(localStorage.getItem(K)) || seed(); } catch(e){ return seed(); } };
+  const load = () => { let d; try { d = JSON.parse(localStorage.getItem(K)) || seed(); } catch(e){ d = seed(); } d.fb = d.fb || []; return d; };
+  const fbFor = (d, u) => d.fb.filter(f => u.role === 'lead' || u.role === 'management' || (u.role === 'designer' ? f.Designer === u.name
+    : f.Rater === u.name || f.RatedBy === u.name || (u.role === 'engineering' && f.Kind === 'Engineering')));
+  const ask = (d, r, kind, by) => { let f = d.fb.find(x => x.Key === r.ID + '|' + kind); if (f) return f;
+    f = { Key:r.ID + '|' + kind, ID:r.ID, Client:r.Client, Designer:r.AssignedTo || '', Kind:kind, Rater:kind === 'Requester' ? r.CreatedBy : 'Engineering team', AskedAt:now(), AskedBy:by || '',
+      RemindedAt:'', ReceivedAt:'', RatedBy:'', Average:'', Comment:'' }; d.fb.push(f); return f; };
   const save = d => { try { localStorage.setItem(K, JSON.stringify(d)); } catch(e){} };
   function call(action, data, user){
     const d = load(); let out;
     const lg = (id, action, detail) => d.log.push({ id, time:now(), by:user.name, action, detail });
-    if (action === 'list') out = { requests:d.req, team, holidays:DEFAULT_HOLIDAYS, now:now() };
+    if (action === 'list') out = { requests:d.req, team, holidays:DEFAULT_HOLIDAYS, feedback:fbFor(d, user), now:now() };
+    else if (action === 'handover') {
+      const r = d.req.find(x => x.ID === data.id);
+      if (!r.HandoverAt) { r.HandoverAt = now(); r.HandoverBy = user.name; ask(d, r, 'Engineering', user.name); lg(r.ID, 'Handover', 'Handed over to Engineering — Engineering asked to rate the drawings'); }
+      out = r;
+    } else if (action === 'rate') {
+      const r = d.req.find(x => x.ID === data.id), f = ask(d, r, data.kind, user.name), s = data.scores;
+      const sum = FB_POINTS.reduce((a, p) => a + Number(s[p[0]]), 0);
+      Object.assign(f, s, { Average:Math.round(sum / 5 * 10) / 10, Comment:data.comment || '', ReceivedAt:now(), RatedBy:user.name, Designer:r.AssignedTo || '' });
+      lg(r.ID, 'Feedback', (data.kind === 'Engineering' ? 'Engineering rating' : 'Rating') + ' ★ ' + f.Average + ' / 5' + (f.Comment ? ' — "' + f.Comment + '"' : ''));
+      out = fbFor(d, user);
+    }
     else if (action === 'log') out = d.log.filter(l => l.id === data.id).slice().reverse();
     else if (action === 'comment') { lg(data.id, 'Comment', data.text); out = d.log.filter(l => l.id === data.id).slice().reverse(); }
     else if (action === 'create') {
@@ -1395,6 +1759,7 @@ const Demo = (() => {
         r[k] = c[k];
       });
       r.UpdatedAt = now(); r.UpdatedBy = user.name; lg(r.ID, 'Updated', notes.join('; ')); out = r;
+      if (c.Status === 'Completed') ask(d, r, 'Requester', user.name);
     } else if (action === 'login') out = user;
     else if (action === 'teamAdmin') out = teamAdmin(d);
     else if (action === 'pushConfig') out = { ready:false };
@@ -1419,13 +1784,14 @@ function pickDemoUser(){
     <div class="actions" style="flex-direction:column">
       <button class="btn" data-u="Uditha|lead">Uditha — Design Head (assigns jobs, manages team)</button>
       <button class="btn alt" data-u="Nimal|designer">Nimal — Designer</button>
-      <button class="btn alt" data-u="Kavish|sales">Kavish — Sales (adds requests)</button>
+      <button class="btn alt" data-u="Kavish|sales">Kavish — Sales (adds requests, rates finished jobs)</button>
+      <button class="btn alt" data-u="Ruwan|engineering">Ruwan — Engineering (adds requests, rates drawings)</button>
       <button class="btn alt" data-u="Mr Champika|management">Mr Champika — Management (view &amp; comment)</button>
     </div>
     <p style="margin-top:14px"><button class="link" id="resetDemo">Reset demo data</button></p>`);
   $('#sheet').querySelectorAll('[data-u]').forEach(b => b.onclick = () => {
     const [name, role] = b.dataset.u.split('|');
-    closeModal(); startDemo({ name, role, team: role === 'sales' ? 'Sales' : role === 'management' ? 'Management' : 'Design' });
+    closeModal(); startDemo({ name, role, team: role === 'sales' ? 'Sales' : role === 'engineering' ? 'Engineering' : role === 'management' ? 'Management' : 'Design' });
   });
   $('#resetDemo').onclick = () => { Demo.reset(); toast('Demo data reset'); };
 }
